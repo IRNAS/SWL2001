@@ -445,7 +445,7 @@ smtc_se_return_code_t smtc_secure_element_derive_relay_session_keys( uint32_t de
 }
 
 smtc_se_return_code_t smtc_secure_element_process_join_accept( smtc_se_join_req_identifier_t join_req_type,
-                                                               uint8_t* joineui, uint16_t dev_nonce,
+                                                               uint8_t joineui[SMTC_SE_EUI_SIZE], uint16_t dev_nonce,
                                                                const uint8_t* enc_join_accept,
                                                                uint8_t enc_join_accept_size, uint8_t* dec_join_accept,
                                                                uint8_t* version_minor, uint8_t stack_id )
