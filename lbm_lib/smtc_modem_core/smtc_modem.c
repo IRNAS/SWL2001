@@ -365,6 +365,8 @@ void smtc_modem_set_radio_context( uint8_t stack_id, smtc_modem_radio_type_t rad
 	    SMTC_MODEM_HAL_TRACE_ERROR( "Unknown radio type\n" );
 	    return;
     }
+    // Save modem radio context in case of direct access to radio by the modem
+    modem_set_radio_ctx( stack_id, modem_radio[stack_id].ral.context );
 }
 
 const void* smtc_modem_get_radio_context( uint8_t stack_id )
